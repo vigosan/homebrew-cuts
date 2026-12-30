@@ -1,6 +1,6 @@
 cask "cuts" do
-  version "1.9.2"
-  sha256 "0c0326db9c453b3e5dbadc0ad610de0b604911d7c3c09d6a6fb0e9eee7e6f61f"
+  version "1.10.0"
+  sha256 "6a498c81fca1f8f8752d74a0b2e573a98e13b53b6470b8873a9e9df7b3d06d8e"
 
   url "https://github.com/vigosan/cuts-releases/releases/download/v#{version}/Cuts-mac.dmg"
   name "Cuts"
